@@ -41,6 +41,9 @@ base/postgres/data/*
 
 /ENV_VARIABLES.md
 
+/AGENTS.md
+/.agents/
+
 # Claude Code — конфигурация вынесена в ../claude-config (симлинки)
 /CLAUDE.md
 /.claude/
